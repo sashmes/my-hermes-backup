@@ -20,15 +20,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 4743
+        "completed": 4745
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T18:35:25.376953+00:00",
-      "next_run_at": "2026-12-22T09:00:00+00:00",
-      "last_run_at": "2026-12-22T08:01:09.333685+00:00",
+      "next_run_at": "2026-12-22T11:00:00+00:00",
+      "last_run_at": "2026-12-22T10:01:04.934397+00:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 403: Gemini HTTP 403 (PERMISSION_DENIED): Permission denied on the service.",
       "last_delivery_error": null,
@@ -44,5 +44,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-22T08:01:09.334374+00:00"
+  "updated_at": "2026-12-22T10:01:04.934956+00:00"
 }
