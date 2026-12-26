@@ -20,17 +20,17 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 4844
+        "completed": 4845
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T18:35:25.376953+00:00",
-      "next_run_at": "2026-12-26T14:00:00+00:00",
-      "last_run_at": "2026-12-26T13:00:55.159104+00:00",
+      "next_run_at": "2026-12-26T15:00:00+00:00",
+      "last_run_at": "2026-12-26T14:01:04.552546+00:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 401: Missing Authentication header",
+      "last_error": "RuntimeError: HTTP 403: Gemini HTTP 403 (PERMISSION_DENIED): Your billing account has a payment or verification issue. Check your billing details at https://aistudio.google.com/billing to restore service. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
@@ -44,5 +44,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-26T13:00:55.160156+00:00"
+  "updated_at": "2026-12-26T14:01:04.553220+00:00"
 }
