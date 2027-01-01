@@ -20,17 +20,17 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 4981
+        "completed": 4982
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T18:35:25.376953+00:00",
-      "next_run_at": "2027-01-01T07:00:00+00:00",
-      "last_run_at": "2027-01-01T06:00:38.218046+00:00",
+      "next_run_at": "2027-01-01T08:00:00+00:00",
+      "last_run_at": "2027-01-01T07:01:09.847920+00:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 401: Missing Authentication header",
+      "last_error": "RuntimeError: HTTP 429: Gemini HTTP 429 (RESOURCE_EXHAUSTED): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. S",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
@@ -44,5 +44,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2027-01-01T06:00:38.218480+00:00"
+  "updated_at": "2027-01-01T07:01:09.848426+00:00"
 }
