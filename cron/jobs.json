@@ -20,17 +20,17 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 4978
+        "completed": 4979
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T18:35:25.376953+00:00",
-      "next_run_at": "2027-01-01T04:00:00+00:00",
-      "last_run_at": "2027-01-01T03:03:05.342907+00:00",
+      "next_run_at": "2027-01-01T05:00:00+00:00",
+      "last_run_at": "2027-01-01T04:00:37.602266+00:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 429: Gemini HTTP 429 (RESOURCE_EXHAUSTED): Resource has been exhausted (e.g. check quota).",
+      "last_error": "RuntimeError: HTTP 401: Missing Authentication header",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
@@ -44,5 +44,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2027-01-01T03:03:05.343314+00:00"
+  "updated_at": "2027-01-01T04:00:37.602676+00:00"
 }
